@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Movie Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🎬 Movie Management System</h1>
+
+  <section id="movieSection">
+    <h2>Available Movies</h2>
+    <div id="movieList">Loading...</div>
+  </section>
+
+  <section id="addMovieSection">
+    <h2>Add Movie</h2>
+    <form id="addMovieForm">
+      <input type="text" name="title" placeholder="Title" required><br>
+      <input type="text" name="genre" placeholder="Genre" required><br>
+      <input type="number" step="0.1" name="rating" placeholder="Rating" required><br>
+      <input type="number" name="year" placeholder="Year" required><br>
+      <button type="submit">Add Movie</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+<!--  For the Web Part:
+
+
+Install XAMPP or WAMP.
+
+
+Copy the entire web/ folder into htdocs (for XAMPP).
+Example path:
+C:\xampp\htdocs\MovieSystem
+
+
+Start Apache and MySQL in XAMPP Control Panel.
+
+
+Go to phpMyAdmin → Import → movie_system.sql.
+
+
+Open browser → http://localhost/MovieSystem/index.html
+
+
+ You should see your web app loading movies and allowing you to add new ones.
+
+ For the Java Part:
+
+
+Install JDK 8+ and any IDE (e.g., NetBeans, IntelliJ, Eclipse).
+
+
+Create a new Java project called MovieSystemAdmin.
+
+
+Add the files from java_app/ into src/.
+
+
+Download and add mysql-connector-j.jar to your project libraries.
+(Available at: https://dev.mysql.com/downloads/connector/j/)
+
+
+Run ViewMovies.java or AddMovie.java.
+
+
+ It connects to the same database as your PHP site.
+
+ OPTIONAL BONUS: XML/XSL
+Visit:
+ http://localhost/MovieSystem/movies_xml.php
+to see your data transformed via XSL — this covers your XML/XSL practical.
+
+ Final Outcome
+ComponentTechnologies UsedSubjectWeb AppHTML, CSS, JS, AJAX, PHPScripting LanguagesData StorageMySQL (CRUD)DBMSAdmin AppJava Swing + JDBCJavaExport FeatureXML + XSLScripting Languages
+
+Would you like me to also include user login/registration (PHP + Java) so both the web and Java app have authentication?
+
+
+OPTIONAL BONUS: XML/XSL
+
+Visit:
+ http://localhost/MovieSystem/movies_xml.php
+
+to see your data transformed via XSL — this covers your XML/XSL practical.-->
